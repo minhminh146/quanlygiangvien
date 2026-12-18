@@ -6,7 +6,7 @@ Dự án thực hành môn MH31 - Xây dựng website bằng phần mềm mã ng
 ## Đã thực hiện ở Bài 1
  
 - Tạo dự án bằng Composer, kết nối cơ sở dữ liệu MySQL quanly_giangvien
-- Các route: /gioi-thieu, /giang-vien/{ma}, /xin-chao/{ten?}, /lien-ket
+- Các route: /gioi-thieu, /giang-vien/xin-chao/lien-ket
  
 ## Tác giả
  
